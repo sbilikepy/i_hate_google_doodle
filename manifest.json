@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "i_hate_google_doodle",
+  "version": "0.2.0",
+  "description": "Kills the fucking doodle, ads and AI spam. Homepage = just the search box. Results = 5 links, no AI Overview, no noise.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.google.com/*",
+        "*://www.google.com.ua/*",
+        "*://www.google.ru/*"
+      ],
+      "js": ["rules.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
